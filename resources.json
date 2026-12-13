@@ -1707,6 +1707,18 @@
         ]
     },
     {
+        "name": "UserSearch",
+        "link": "https://usersearch.com/",
+        "desc": "Username, email and phone research across public and premium data sources in one platform. Some username searches work without an account; full access requires an account and premium data is paid.",
+        "tags": [
+            "username",
+            "email",
+            "phone",
+            "search",
+            "people"
+        ]
+    },
+    {
         "name": "VGG Image Search Engine",
         "link": "http://robots.ox.ac.uk/~vgg/software/vise",
         "desc": "Standalone app that image searches large collections of images",
