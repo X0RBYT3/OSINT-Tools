@@ -1296,6 +1296,13 @@ Why not take a look at [our list of contributors](https://github.com/Nekurone/PI
 - Tags: ['maps', 'info']
 
 ---
+## [UserSearch](https://usersearch.com/)
+
+#### Username, email and phone research across public and premium data sources in one platform. Some username searches work without an account; full access requires an account and premium data is paid.
+
+- Tags: ['username', 'email', 'phone', 'search', 'people']
+
+---
 ## [VGG Image Search Engine](http://robots.ox.ac.uk/~vgg/software/vise)
 
 #### Standalone app that image searches large collections of images
